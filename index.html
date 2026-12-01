@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Metadatos para codificación, adaptación móvil y descripción del sitio. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio personal de un aprendiz de ADSO del SENA">
+    <title>Portafolio Jose Manuel Henao</title>
+    <!-- Bootstrap aporta la cuadrícula de proyectos; style.css contiene los estilos propios. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js?v=2" defer></script>
+</head>
+
+<body>
+    <!-- Encabezado con identidad del portafolio, navegación y control del tema. -->
+    <header class="header">
+        <div class="titulo">
+            <h1>Jose Manuel Henao</h1>
+            <p>Aprendiz SENA - Análisis y Desarrollo de Software</p>
+        </div>
+
+        <nav class="nave" aria-label="Navegación principal">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="tema">
+                <img src="/assets/tema.png" alt="tema" width="40px" height="40px">
+            </button>
+        </nav>
+    </header>
+
+    <!-- Contenido principal organizado en secciones enlazadas desde la navegación. -->
+    <main>
+
+        <!-- Presentación personal, perfil, objetivos e información adicional. -->
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+
+            <div class="tarjetas-sobre-mi">
+                <article id="pres">
+                    <h3>Presentación personal</h3>
+
+                    <p>
+                        Hola, soy Jose Manuel, aprendiz del programa
+                        Analisis y Desarrollo de Software (ADSO)
+                        en el SENA, Centro Tecnologico de la Manufactura Avanzada.
+                    </p>
+                    <p>
+                        Me interesa aprender sobre programación, desarrollo web
+                        y bases de datos. Aunque, lo que mas me interesa es el diseño de interacciones y aplicativos
+                        complementarios para diseño de páginas web y aplicaciones de escritorio.
+                    </p>
+                </article>
+                <article id="perfil">
+                    <h4>Mi perfil profesional</h4>
+                    <p>
+                        Actualmente estoy fortaleciendo mis conocimientos
+                        en programación y desarrollo de software mediante el SENA y el programa actual en el que me
+                        encuentro.
+                    </p>
+                </article>
+                <article id="objetivo">
+                    <h4>Mi objetivo</h4>
+                    <p>
+                        Mi objetivo es desarrollar mis habilidades logicas y técnicas para convertirme en un profesional
+                        competente en el campo del desarrollo de software, capaz de contribuir a proyectos y así poder
+                        vivir
+                        de esto
+                    </p>
+                </article>
+                <article id="aprendizaje">
+                    <h4>Aprendizaje constante</h4>
+                    <p>
+                        Yo miro videos en Youtube, para aprender nuevas cosas dependiendo el lenguaje que este viendo,
+                        tambien practico haciendo programas que podrían ayudar a negocios pequeños como el chatbot de
+                        Spa
+                        para mascotas.
+                    </p>
+                </article>
+            </div>
+
+            <aside id="informacion-adicional">
+                <h3>Información adicional</h3>
+                <p>
+                    Soy una persona que aprende mucho a su manera y generalmente soy muy impaciente, pero cuando algo me
+                    gusta me centro totalmente en entenderlo.
+                </p>
+            </aside>
+
+        </section>
+
+        <!-- Tecnologías conocidas y descripción del proceso de aprendizaje. -->
+        <section id="habilidades">
+            <h2>Mis habilidades</h2>
+
+            <div class="tarjetas-habilidades">
+                <article id="web">
+                    <h3>Desarrollo web</h3>
+
+                    <ul id="leng">
+                        <li>
+                            <img src="./assets/html-5.png" alt="HTML" width="20px" height="20px">
+                            HTML
+                        </li>
+                        <li>
+                            <img src="./assets/css-3.png" alt="CSS" width="20px" height="20px">
+                            CSS
+                        </li>
+                        <li>
+                            <img src="./assets/php.png" alt="PHP" width="20px" height="20px">
+                            PHP
+                        </li>
+                    </ul>
+                </article>
+
+                <article id="programacion">
+                    <h3>Programación y bases de datos</h3>
+
+                    <ul id="leng">
+                        <li>
+                            <img src="./assets/python.png" alt="Python" width="20px" height="20px">
+                            Python
+                        </li>
+                        <li>
+                            <img src="./assets/sql-server.png" alt="SQL" width="20px" height="20px">
+                            SQL
+                        </li>
+                        <li>
+                            <img src="./assets/js.png" alt="JavaScript" width="20px" height="20px">
+                            JavaScript
+                        </li>
+                    </ul>
+                </article>
+                <br>
+            </div>
+            <aside id="proceso">
+                <h3>Mi proceso de aprendizaje</h3>
+
+                <ol id="leng">
+                    <li>Veo el problema gran cantidad de veces hasta que lo entiendo bien.</li>
+                    <li>Pienso en el camino/opciones más viables para resolverlo</li>
+                    <li>Escribo el codigo de acuerdo a mi logica y a mis conocimientos</li>
+                    <li>Reviso el codigo, linea por linea y soluciono posibles errores que pueda tener</li>
+                </ol>
+            </aside>
+        </section>
+
+        <!-- Tarjetas de proyectos; las clases row/col de Bootstrap forman la cuadrícula. -->
+        <section id="proyectos">
+            <h2>Mis proyectos</h2>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <article id="helados" class="card h-100 proyecto-card">
+                        <img src="./assets/heladeria.jpg" class="card-img-top proyecto-imagen"
+                            alt="Página web de Helados Fascinación">
+                        <div class="card-body">
+                            <h3 class="card-title">Proyecto 1: Helados Fascinación</h3>
+
+                            <p class="card-text">
+                                Proyecto de una página web para una heladería.
+                                Su objetivo es mostrar productos, presentar servicios
+                                para eventos y proporcionar información de contacto.
+                            </p>
+
+                            <p class="card-text">
+                                <strong>Tecnologías:</strong> <img src="./assets/html-5.png" alt="HTML" width="40px"
+                                    height="40px"> - <img src="./assets/css-3.png" alt="CSS" width="40px" height="40px">
+                                - <img src="./assets/php.png" alt="PHP" height="40px" width="40px"> - <img
+                                    src="./assets/database.png" alt="MySQL" width="50px" height="50px">
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <article id="chatbot" class="card h-100 proyecto-card">
+                        <img src="./assets/spaperro.jpg" class="card-img-top proyecto-imagen"
+                            alt="Chatbot para un spa de mascotas">
+                        <div class="card-body">
+                            <h3 class="card-title">Proyecto 2: Chatbot Spa Mascotas</h3>
+
+                            <p class="card-text">
+                                Programa que agenda citas para un spa de mascotas. Permite a los usuarios seleccionar
+                                servicios,
+                                horarios y recibir confirmaciones.
+                            </p>
+
+                            <p class="card-text">
+                                <strong>Tecnología:</strong> <img src="./assets/python.png" alt="Python" height="40px"
+                                    width="40px"> - <img src="./assets/database.png" alt="MySQL" width="50px"
+                                    height="50px">
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <br>
+    </main>
+
+    <!-- Datos de contacto, redes sociales y aviso de derechos de autor. -->
+    <footer id="contacto">
+        <div class="footer">
+
+            <div class="contacto-info">
+                <h3>Contacto</h3>
+                <p>Email: josemanuelhe23@gmail.com</p>
+                <p>Teléfono: +57 319 3167870</p>
+            </div>
+
+            <div class="contacto-enlaces">
+                <h3>Enlaces</h3>
+                <a href="https://www.instagram.com/ze0lly/" target="_blank">
+                    <img src="./assets/white_ig.png" alt="Instagram" width="50px" height="50px">
+                </a>
+                <a href="https://www.tiktok.com/@jm.zll" target="_blank">
+                    <img src="./assets/tiktok-white.png" alt="Tiktok" width="56px" height="56px">
+                </a>
+                <a href="https://github.com/48pakas" target="_blank">
+                    <img src="./assets/github-white-icon.png" alt="Github" width="54px" height="54px">
+                </a>
+            </div>
+
+
+
+        </div>
+
+        <div class="copy">
+            <p>© 2026 Jose Manuel Henao.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

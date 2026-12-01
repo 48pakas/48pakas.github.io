@@ -1,0 +1,495 @@
+/* Fuentes externas utilizadas en el texto general y los encabezados */
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* Reinicio para mantener dimensiones y espaciados predecibles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+:root {
+    /* Variables declaradas para ser utilizadas más tarde */
+    --color-principal: #141923;
+    --color-secundario: #1d2330;
+    --color-terciario: #5d8ef7;
+    --color-tarjeta: #2d3748;
+
+    --color-principal-muy-claro: #e8eef7;
+    --color-secundario-muy-claro: #dbe4f0;
+    --color-terciario-muy-claro: #3567c8;
+    --color-tarjeta-muy-claro: #cbd6e5;
+}
+
+
+/* Estilo y jerarquía*/
+body {
+    background-color: var(--color-principal);
+    color: white;
+    font-family: "Concert One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    font-size: 1.5rem
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Arvo", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: var(--color-terciario);
+}
+
+/* Encabezado, título, barra de navegación y botón para alternar el tema */
+.header {
+    background-color: var(--color-secundario);
+    padding: 2rem 0 1rem;
+    position: relative;
+}
+
+.tema {
+    background-color: var(--color-principal);
+    border-color: var(--color-principal);
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+/* El tema claro cambia las variables de color sin cambiar la estructura */
+body.claro {
+    --color-principal: var(--color-principal-muy-claro);
+    --color-secundario: var(--color-secundario-muy-claro);
+    --color-terciario: var(--color-terciario-muy-claro);
+    --color-tarjeta: var(--color-tarjeta-muy-claro);
+
+    background-color: var(--color-principal);
+    color: #263247;
+}
+
+body.claro .header,
+body.claro footer {
+    background-color: var(--color-secundario);
+}
+
+body.claro .titulo p {
+    color: #435269;
+}
+
+body.claro .nave a,
+body.claro #leng li,
+body.claro .proyecto-card {
+    color: #263247;
+}
+
+body.claro #sobre-mi,
+body.claro #habilidades,
+body.claro #proyectos {
+    background-color: var(--color-tarjeta);
+    color: #263247;
+}
+
+body.claro #pres,
+body.claro #perfil,
+body.claro #objetivo,
+body.claro #aprendizaje,
+body.claro #informacion-adicional,
+body.claro #web,
+body.claro #programacion,
+body.claro #proceso,
+body.claro .proyecto-card {
+    background-color: var(--color-principal);
+}
+
+body.claro .nave a:hover,
+body.claro #leng li:hover {
+    background-color: var(--color-terciario);
+    color: #fff;
+}
+
+body.claro .tema {
+    color: #263247;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 2rem;
+}
+
+h1 {
+    color: var(--color-terciario);
+    margin: 0;
+}
+
+.titulo p {
+    color: #dfe8ff;
+    margin: 0.5rem 0 1.5rem;
+}
+
+.nave {
+    text-align: center;
+    font-size: 2rem;
+}
+
+.nave ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.nave a {
+    display: inline-block;
+    background-color: var(--color-tarjeta);
+    color: white;
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+
+.nave a:hover {
+    background-color: var(--color-terciario);
+    color: var(--color-principal);
+    box-shadow: 0 0 12px var(--color-terciario);
+}
+
+/* Tarjetas y presentación de la sección "Sobre mí" */
+#sobre-mi {
+    background-color: var(--color-tarjeta);
+    margin: 4rem;
+    padding: 2rem;
+    border-radius: 10px;
+    font-size: 1.9rem;
+}
+
+#sobre-mi h2 {
+    color: var(--color-terciario);
+}
+
+.tarjetas-sobre-mi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+#pres,
+#perfil,
+#objetivo,
+#aprendizaje {
+    background-color: var(--color-principal);
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+#pres h3,
+#perfil h4,
+#objetivo h4,
+#aprendizaje h4 {
+    color: var(--color-terciario);
+}
+
+#informacion-adicional {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: var(--color-principal);
+    border-radius: 1rem;
+}
+
+#informacion-adicional h3 {
+    color: var(--color-terciario);
+}
+
+/* Listas de tecnologías y tarjetas de habilidades/proceso */
+#habilidades {
+    background-color: var(--color-tarjeta);
+    margin: 4rem;
+    padding: 2rem;
+    border-radius: 10px;
+    font-size: 1.9rem;
+
+}
+
+#leng {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+
+}
+
+.tarjetas-habilidades {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    align-items: center;
+}
+
+#web,
+#programacion,
+#proceso {
+    background-color: var(--color-principal);
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+#leng li {
+    display: inline-block;
+    background-color: var(--color-tarjeta);
+    color: white;
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    transition: 0.5s;
+    align-content: center;
+    align-items: center;
+}
+
+#leng li:hover {
+    background-color: var(--color-terciario);
+    color: var(--color-principal);
+    box-shadow: 0 0 12px var(--color-terciario);
+}
+
+.tarjetas-habilidades li {
+    transition: transform 0.5s;
+}
+
+/* Cuadrícula de proyectos y presentación de sus imágenes y tarjetas */
+#proyectos {
+    background-color: var(--color-tarjeta);
+    margin: 4rem;
+    padding: 2rem;
+    border-radius: 10px;
+    font-size: 1.9rem;
+}
+
+.card-text img:hover {
+    background-color: var(--color-terciario);
+    color: var(--color-principal);
+    box-shadow: 0 0 12px var(--color-terciario);
+    transition: 0.5s;
+}
+
+.proyecto-card {
+    background-color: var(--color-principal);
+    color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.proyecto-imagen {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Pie de página: datos de contacto y enlaces */
+footer {
+    background-color: var(--color-secundario);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem 2.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer>div {
+    flex: 1 1 250px;
+}
+
+.footer h3 {
+    padding: 2rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.footer a,
+p {
+    font-size: 1.8rem;
+    padding: 2px;
+}
+
+/* RESPONSIVE PARA TABLETS:
+   Pantallas de hasta 992 px.
+   Reduce los margenes de las secciones y cambia las tarjetas
+   de "Sobre mi" de 4 columnas a 2 columnas. */
+@media (max-width: 992px) {
+
+    #sobre-mi,
+    #habilidades,
+    #proyectos {
+        margin: 2.5rem 2rem;
+    }
+
+    .tarjetas-sobre-mi {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* RESPONSIVE PARA MOVILES:
+   Pantallas de hasta 768 px.
+   Convierte las cuadriculas en una sola columna, reduce el texto
+   y el espaciado, ajusta las imagenes y organiza el footer. */
+@media (max-width: 768px) {
+    body {
+        font-size: 1.4rem;
+    }
+
+    .header {
+        padding: 1.5rem 1rem 1rem;
+    }
+
+    .nave ul {
+        gap: 0.8rem;
+    }
+
+    .nave a {
+        min-width: 12rem;
+        padding: 0.9rem 1.2rem;
+    }
+
+    #sobre-mi,
+    #habilidades,
+    #proyectos {
+        margin: 2rem 1.2rem;
+        padding: 1.5rem;
+        font-size: 1.7rem;
+    }
+
+    .tarjetas-sobre-mi,
+    .tarjetas-habilidades {
+        grid-template-columns: 1fr;
+    }
+
+    #leng {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    #leng li {
+        max-width: 100%;
+        padding: 0.8rem 1rem;
+    }
+
+    #informacion-adicional,
+    #proceso {
+        margin-top: 1.2rem;
+    }
+
+    .proyecto-imagen {
+        height: auto;
+        max-height: 220px;
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 1.2rem 2rem;
+    }
+
+    .footer>div {
+        width: 100%;
+        flex: none;
+    }
+
+    .footer h3 {
+        padding: 1.5rem 0 0.8rem;
+    }
+}
+
+/* RESPONSIVE PARA SMARTPHONES PEQUENOS:
+   Pantallas de hasta 480 px.
+   Organiza el menu verticalmente, amplia los enlaces al ancho total,
+   reduce las secciones y coloca las habilidades una debajo de otra. */
+@media (max-width: 480px) {
+    .titulo h1 {
+        font-size: 2.4rem;
+    }
+
+    .titulo p {
+        font-size: 1.4rem;
+    }
+
+    .nave {
+        font-size: 1.6rem;
+    }
+
+    .nave ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .nave a {
+        width: 100%;
+    }
+
+    #sobre-mi,
+    #habilidades,
+    #proyectos {
+        margin: 1.2rem 0.8rem;
+        padding: 1.2rem;
+        border-radius: 8px;
+    }
+
+    #pres,
+    #perfil,
+    #objetivo,
+    #aprendizaje,
+    #web,
+    #programacion,
+    #proceso,
+    #informacion-adicional {
+        padding: 1.2rem;
+    }
+
+    #leng {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #leng li {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer a,
+    p {
+        font-size: 1.5rem;
+    }
+
+    .contacto-enlaces a {
+        display: inline-block;
+        margin: 0.4rem;
+    }
+}
